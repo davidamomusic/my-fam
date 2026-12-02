@@ -10,6 +10,8 @@ firmware** (stock). Tested on all three.
 
 **Get it on Gumroad (pay what you want): [davidamo.gumroad.com/l/my-fam](https://davidamo.gumroad.com/l/my-fam)**
 
+Manual: [user manual (PDF)](docs/MY-FAM-user-manual.pdf) · [cheat sheet (PDF)](docs/MY-FAM-cheat-sheet.pdf)
+
 Promo video: [YouTube](https://youtu.be/aYvvfblMpzU) · [16:9 file](docs/promo/MY-FAM_promo_youtube_16x9.mp4) · [Instagram reel 9:16](docs/promo/MY-FAM_promo_reel_9x16.mp4)
 
 > [!WARNING]
